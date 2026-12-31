@@ -34,12 +34,12 @@ An ad-free, trackless, pastel-toned live internet radio PWA: **212 verified radi
 
 Verification is a real `GET` per stream: HTTPS, HTTP 200, `audio/*`, first bytes received, `icy-br` recorded — see [`verification.json`](verification.json). Station metadata comes from the public [radio-browser.info](https://www.radio-browser.info/) API; the original 40 hand-picked stations stay first in each genre.
 
-| Genre | Stations | Countries (excl. curated) |
+| Genre | Stations | Countries |
 | --- | --- | --- |
-| **Jazz** | 60 | 53 |
+| **Jazz** | 60 | 50 |
 | **Classical** | 60 | 45 |
-| **Indie** | 50 | 59 |
-| **Brazil** | 42 | 11 |
+| **Indie** | 50 | 40 |
+| **Brazil** | 42 | 13 |
 | **Total** | **212** | **73** |
 
 ## Files
