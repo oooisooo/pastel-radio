@@ -143,13 +143,13 @@
             '</button>' +
           '</div>' +
           '<p class="card-blurb">' + esc(s.blurb) + '</p>' +
-          '<div class="card-foot">' +
-            '<span class="badge">' + s.bitrate + ' kbps · ' + esc(s.codec) + '</span>' +
-            '<span class="live-tag"><i class="live-dot" aria-hidden="true"></i> LIVE</span>' +
-            '<button class="play-btn" type="button" data-action="play" data-id="' + s.id + '" aria-label="재생: ' + esc(s.name) + '">' +
-              '<svg class="icon"><use href="#i-play"/></svg>' +
-            '</button>' +
-          '</div>' +
+        '</div>' +
+        '<div class="card-foot">' +
+          '<span class="badge">' + s.bitrate + ' kbps · ' + esc(s.codec) + '</span>' +
+          '<span class="live-tag"><i class="live-dot" aria-hidden="true"></i> LIVE</span>' +
+          '<button class="play-btn" type="button" data-action="play" data-id="' + s.id + '" aria-label="재생: ' + esc(s.name) + '">' +
+            '<svg class="icon"><use href="#i-play"/></svg>' +
+          '</button>' +
         '</div>' +
       '</article>'
     );
