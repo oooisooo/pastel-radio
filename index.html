@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pastel Radio — Jazz · Classical · Indie · Brazil</title>
+  <meta name="description" content="광고 없이 흐르는 파스텔 라디오 — 재즈, 클래식, 인디, 브라질 음악을 한 곳에서. Pastel Radio · Jazz · Classical · Indie · Brazil.">
+  <meta name="theme-color" content="#FAF6F1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Pastel Radio">
+  <meta property="og:title" content="Pastel Radio — Jazz · Classical · Indie · Brazil">
+  <meta property="og:description" content="A soft corner of the dial — ad-free pastel radio for slow evenings.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-playing="0">
+
+  <!-- Icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 5.7v12.6a.9.9 0 0 0 1.38.76l9.6-6.3a.9.9 0 0 0 0-1.52l-9.6-6.3A.9.9 0 0 0 8.5 5.7Z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5.6" width="3.6" height="12.8" rx="1.3" fill="currentColor"/><rect x="13.4" y="5.6" width="3.6" height="12.8" rx="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M6.5 5.5v13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/><path d="M18 6.3v11.4a.8.8 0 0 1-1.24.67l-8.5-5.7a.8.8 0 0 1 0-1.34l8.5-5.7A.8.8 0 0 1 18 6.3Z" fill="currentColor"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M17.5 5.5v13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/><path d="M6 6.3v11.4a.8.8 0 0 0 1.24.67l8.5-5.7a.8.8 0 0 0 0-1.34l-8.5-5.7A.8.8 0 0 0 6 6.3Z" fill="currentColor"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.3c-.3 0-.6-.1-.85-.28C8.3 17.8 4 14.6 4 9.95 4 7.2 6.05 5 8.7 5c1.32 0 2.5.55 3.3 1.48A4.35 4.35 0 0 1 15.3 5C17.95 5 20 7.2 20 9.95c0 4.65-4.3 7.85-7.15 10.07-.25.18-.55.28-.85.28Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart-fill" viewBox="0 0 24 24"><path d="M12 20.3c-.3 0-.6-.1-.85-.28C8.3 17.8 4 14.6 4 9.95 4 7.2 6.05 5 8.7 5c1.32 0 2.5.55 3.3 1.48A4.35 4.35 0 0 1 15.3 5C17.95 5 20 7.2 20 9.95c0 4.65-4.3 7.85-7.15 10.07-.25.18-.55.28-.85.28Z" fill="currentColor" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a.7.7 0 0 0-.92-.88A9.6 9.6 0 1 0 21.08 15.5a.7.7 0 0 0-.88-.9Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.9"/><g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" fill="none"><path d="M12 2.8v2.2M12 19v2.2M2.8 12H5M19 12h2.2M5.5 5.5l1.6 1.6M16.9 16.9l1.6 1.6M18.5 5.5l-1.6 1.6M7.1 16.9l-1.6 1.6"/></g></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9.6h3.2L12 5.6v12.8l-4.8-4H4a.9.9 0 0 1-.9-.9v-3a.9.9 0 0 1 .9-.9Z" fill="currentColor"/><path d="M15.4 9.2a4 4 0 0 1 0 5.6M18 6.6a7.6 7.6 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.6h3.2L12 5.6v12.8l-4.8-4H4a.9.9 0 0 1-.9-.9v-3a.9.9 0 0 1 .9-.9Z" fill="currentColor"/><path d="m16 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-search-off" viewBox="0 0 24 24"><path d="M12 20.3c-.3 0-.6-.1-.85-.28C8.3 17.8 4 14.6 4 9.95 4 7.2 6.05 5 8.7 5c1.32 0 2.5.55 3.3 1.48A4.35 4.35 0 0 1 15.3 5C17.95 5 20 7.2 20 9.95c0 4.65-4.3 7.85-7.15 10.07-.25.18-.55.28-.85.28Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Pastel Radio 홈">
+        <img class="brand-icon" src="./icon.svg" width="46" height="46" alt="">
+        <span class="brand-text">
+          <h1 class="brand-name">Pastel Radio</h1>
+          <span class="brand-sub">Jazz · Classical · Indie · Brazil</span>
+        </span>
+      </a>
+      <div class="top-actions">
+        <span class="top-badge" aria-hidden="true"><i class="live-dot"></i> 24/7 · Ad-free</span>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="다크 모드로 전환" title="테마 바꾸기">
+          <svg class="icon"><use href="#i-moon"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" aria-label="지금 듣기">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span> ON AIR · 24/7 · NO ADS</span>
+          <p class="hero-title">A soft corner<br><em>of the dial.</em></p>
+          <p class="hero-sub">재즈도, 클래식도, 인디도, 브라질의 보사노바도 — 광고 없이 파스텔빛으로 흐르는 라디오.</p>
+          <div class="hero-actions">
+            <button class="btn-primary" id="heroPlay" type="button">
+              <svg class="icon"><use id="heroPlayIcon" href="#i-play"/></svg>
+              <span id="heroPlayLabel">지금 듣기</span>
+            </button>
+            <span class="hero-hint" id="heroHint">추천 · Jazz24</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="poster-disc" id="posterDisc">
+            <div class="poster-vinyl">
+              <div class="poster-label"><span id="posterInitial">J</span></div>
+            </div>
+          </div>
+          <span class="note note-a">♪</span>
+          <span class="note note-b">♫</span>
+          <span class="note note-c">✦</span>
+          <span class="glow glow-a"></span>
+          <span class="glow glow-b"></span>
+        </div>
+      </section>
+
+      <!-- Controls -->
+      <section class="controls" aria-label="방송 필터">
+        <div class="genre-tabs" id="genreTabs" role="tablist" aria-label="장르">
+          <button class="genre-tab is-active" type="button" role="tab" data-genre="all" aria-selected="true">전체</button>
+          <button class="genre-tab genre-jazz" type="button" role="tab" data-genre="jazz" aria-selected="false"><i class="tab-dot" aria-hidden="true"></i>재즈</button>
+          <button class="genre-tab genre-classical" type="button" role="tab" data-genre="classical" aria-selected="false"><i class="tab-dot" aria-hidden="true"></i>클래식</button>
+          <button class="genre-tab genre-indie" type="button" role="tab" data-genre="indie" aria-selected="false"><i class="tab-dot" aria-hidden="true"></i>인디</button>
+          <button class="genre-tab genre-brazil" type="button" role="tab" data-genre="brazil" aria-selected="false"><i class="tab-dot" aria-hidden="true"></i>브라질</button>
+        </div>
+        <button class="fav-toggle" id="favToggle" type="button" aria-pressed="false">
+          <svg class="icon"><use id="favToggleIcon" href="#i-heart"/></svg>
+          <span>즐겨찾기</span>
+          <span class="fav-count" id="favCount">0</span>
+        </button>
+        <div class="region-row" id="regionRow" role="group" aria-label="지역">
+          <span class="region-label">지역</span>
+          <button class="chip is-active" type="button" data-region="all" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-region="us" aria-pressed="false">US</button>
+          <button class="chip" type="button" data-region="europe" aria-pressed="false">Europe</button>
+          <button class="chip" type="button" data-region="brazil" aria-pressed="false">Brazil</button>
+          <button class="chip" type="button" data-region="asia" aria-pressed="false">Korea/Japan</button>
+          <button class="chip" type="button" data-region="other" aria-pressed="false">Other</button>
+        </div>
+      </section>
+
+      <!-- Station grid -->
+      <div class="list-head">
+        <h2 class="list-title" id="listTitle">전체 방송</h2>
+        <span class="list-count" id="listCount">40곳</span>
+        <span class="list-note" id="listNote"><i class="live-dot" aria-hidden="true"></i> 모든 스트림 HTTPS · 연결 확인 완료</span>
+      </div>
+
+      <section class="station-grid" id="stationGrid" aria-live="polite"></section>
+
+      <div class="empty" id="emptyState" hidden>
+        <div class="empty-art" aria-hidden="true"><svg class="icon"><use href="#i-search-off"/></svg></div>
+        <p class="empty-title" id="emptyTitle">조건에 맞는 방송이 없어요</p>
+        <p class="empty-sub" id="emptySub">필터를 바꾸거나 즐겨찾기에 방송을 담아 보세요.</p>
+        <button class="btn-ghost" id="emptyReset" type="button">전체 방송 보기</button>
+      </div>
+
+      <footer class="footer">
+        <p>Pastel Radio — 광고도, 추적도, 로그인도 없어요. 40개의 공개 라디오 스트림은 모두 HTTPS로 검증했어요.</p>
+        <p>방송 목록은 <a href="https://www.radio-browser.info/" target="_blank" rel="noopener noreferrer">radio-browser.info</a> 에서 찾았어요 · <a href="https://github.com/oooisooo/pastel-radio" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Sticky bottom mini player -->
+  <div class="player-wrap">
+    <section class="mini-player genre-jazz" id="miniPlayer" aria-label="재생 컨트롤">
+      <div class="mp-disc" aria-hidden="true">
+        <span class="mp-disc-label"><span id="mpInitial">J</span></span>
+      </div>
+      <div class="mp-meta">
+        <div class="mp-title" id="mpTitle">Jazz24</div>
+        <div class="mp-sub" id="mpSub">재즈 · Seattle, WA · USA</div>
+      </div>
+      <div class="mp-controls">
+        <button class="mp-btn" id="prevBtn" type="button" aria-label="이전 방송"><svg class="icon"><use href="#i-prev"/></svg></button>
+        <button class="mp-btn mp-play" id="playBtn" type="button" aria-label="재생"><svg class="icon"><use id="playBtnIcon" href="#i-play"/></svg></button>
+        <button class="mp-btn" id="nextBtn" type="button" aria-label="다음 방송"><svg class="icon"><use href="#i-next"/></svg></button>
+      </div>
+      <div class="mp-volume">
+        <button class="mp-btn mp-vol-btn" id="muteBtn" type="button" aria-label="음소거"><svg class="icon"><use id="muteIcon" href="#i-volume"/></svg></button>
+        <input class="volume-slider" id="volume" type="range" min="0" max="100" step="1" value="80" aria-label="볼륨">
+      </div>
+      <div class="mp-sleep">
+        <button class="mp-sleep-btn" id="sleepBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="sleepPop">
+          <svg class="icon"><use href="#i-moon"/></svg>
+          <span id="sleepLabel">수면 타이머</span>
+        </button>
+        <div class="sleep-pop" id="sleepPop" hidden role="dialog" aria-label="수면 타이머">
+          <p class="sleep-title">수면 타이머</p>
+          <p class="sleep-desc">설정한 시간이 지나면 볼륨이 서서히 줄며 멈춰요.</p>
+          <div class="sleep-opts" id="sleepOpts">
+            <button type="button" data-min="0" class="is-active">끔</button>
+            <button type="button" data-min="15">15분</button>
+            <button type="button" data-min="30">30분</button>
+            <button type="button" data-min="60">60분</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <audio id="audio" preload="none"></audio>
+
+  <script src="./stations.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

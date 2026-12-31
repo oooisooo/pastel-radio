@@ -1,0 +1,8 @@
+raw/
+shots/
+__pycache__/
+*.pyc
+*.py
+data-stations.json
+verify_report.json
+.DS_Store
