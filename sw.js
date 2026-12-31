@@ -1,11 +1,12 @@
 /* Pastel Radio — service worker (app shell cache only; never touches audio streams) */
-const CACHE = 'pastel-radio-v1';
+const CACHE = 'pastel-radio-v2';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
   './app.js',
   './stations.js',
+  './world-map.js',
   './manifest.webmanifest',
   './icon.svg',
   './icon-192.png',

@@ -6,3 +6,5 @@ __pycache__/
 data-stations.json
 verify_report.json
 .DS_Store
+raw2/
+curated40.json
