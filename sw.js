@@ -1,5 +1,5 @@
 /* Pastel Radio — service worker (app shell cache only; never touches audio streams) */
-const CACHE = 'pastel-radio-v2';
+const CACHE = 'pastel-radio-v3';
 const ASSETS = [
   './',
   './index.html',

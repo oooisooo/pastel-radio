@@ -460,6 +460,12 @@ body[data-playing="1"] .mp-disc { animation-play-state: running; }
 }
 .mp-btn:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
 .mp-btn:active { transform: scale(.94); }
+.mp-fav { flex: none; width: 40px; height: 40px; font-size: 18px; color: var(--ink-3); }
+.mp-fav .icon { width: 19px; height: 19px; }
+.mp-fav:hover { color: var(--heart); }
+.mp-fav.is-fav { color: var(--heart); background: color-mix(in srgb, var(--heart) 16%, transparent); }
+.mp-fav.is-fav:hover { color: var(--heart); background: color-mix(in srgb, var(--heart) 22%, transparent); }
+.mp-fav:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .mp-play { width: 46px; height: 46px; background: var(--acc-bg); color: var(--acc-ink); font-size: 21px; box-shadow: 0 10px 18px -10px rgba(55, 35, 18, .6); }
 .mp-play:hover { background: var(--acc-bg); }
 .mp-play .icon { width: 20px; height: 20px; }
@@ -539,6 +545,8 @@ body[data-playing="1"] .mp-disc { animation-play-state: running; }
   .mp-sub { font-size: 10.5px; }
   .mp-controls { gap: 0; }
   .mp-btn { width: 32px; height: 32px; font-size: 16px; }
+  .mp-fav { width: 40px; height: 40px; font-size: 17px; }
+  .mp-fav .icon { width: 18px; height: 18px; }
   .mp-play { width: 42px; height: 42px; }
   .mp-play .icon { width: 18px; height: 18px; }
   .mp-sleep-btn { width: 36px; height: 36px; padding: 0; justify-content: center; }

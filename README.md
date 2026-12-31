@@ -22,12 +22,12 @@ An ad-free, trackless, pastel-toned live internet radio PWA: **212 verified radi
   - Region quick jumps: **전체 · 미국 · 유럽 · 브라질 · 한·일**
 - **Instant search** — type a station name, city or country (e.g. `seattle`, `japan`, `재즈`) — filters both list and map
 - **Region filter chips** — All · US · Canada · Europe · Brazil · LatAm · Korea/Japan · Asia/Oceania · Other (empty regions auto-hide)
-- **Favorites** — ♥ toggle on every card and map card, persisted in `localStorage`
-- **Sticky bottom mini-player** — spinning pastel vinyl disc, ON AIR equalizer, Prev / Play-Pause / Next, volume slider + mute, Media Session (lock-screen) controls
+- **Favorites** — ♥ toggle on every card, map card, and right inside the mini-player (synced live), persisted in `localStorage`
+- **Sticky bottom mini-player** — spinning pastel vinyl disc, ON AIR equalizer, ♥ favorite for the loaded station, Prev / Play-Pause / Next, volume slider + mute, Media Session (lock-screen) controls
 - **Sleep timer** — off / 15 / 30 / 60 min; fades the volume out gently; live `mm:ss` countdown
 - **Fallback on failure** — if a stream errors or stalls, a toast explains and the player auto-skips to the next station
 - **Light & soft-twilight dark mode** — follows the system theme, with a manual toggle
-- **PWA** — `manifest.webmanifest`, pastel SVG vinyl icon, maskable icon, apple-touch-icon, offline app-shell service worker (`pastel-radio-v2`)
+- **PWA** — `manifest.webmanifest`, pastel SVG vinyl icon, maskable icon, apple-touch-icon, offline app-shell service worker (`pastel-radio-v3`)
 - Keyboard: `Space` play/pause, `←` / `→` prev/next
 
 ## Verified station list (212 / 212 OK)

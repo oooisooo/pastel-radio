@@ -94,6 +94,8 @@
   const mpSub = $('mpSub');
   const playBtn = $('playBtn');
   const playBtnIcon = $('playBtnIcon');
+  const playerFav = $('playerFav');
+  const playerFavIcon = $('playerFavIcon');
   const prevBtn = $('prevBtn');
   const nextBtn = $('nextBtn');
   const muteBtn = $('muteBtn');
@@ -282,6 +284,15 @@
     favToggleIcon.setAttribute('href', state.favoritesOnly ? '#i-heart-fill' : '#i-heart');
   }
 
+  function renderPlayerFav() {
+    const s = byId.get(state.currentId);
+    const fav = !!s && state.favorites.has(s.id);
+    playerFav.classList.toggle('is-fav', fav);
+    playerFav.setAttribute('aria-pressed', String(fav));
+    playerFav.setAttribute('aria-label', (fav ? '즐겨찾기 해제' : '즐겨찾기 추가') + (s ? ': ' + s.name : ''));
+    playerFavIcon.setAttribute('href', fav ? '#i-heart-fill' : '#i-heart');
+  }
+
   function setGenreClass(el, genre) {
     if (!el) return;
     GENRE_CLASSES.forEach(c => el.classList.remove(c));
@@ -300,6 +311,7 @@
     mpInitial.textContent = initialOf(s.name);
     mpTitle.textContent = s.name;
     mpSub.textContent = GENRE_KO[s.genre] + ' · ' + placeMeta(s);
+    renderPlayerFav();
 
     if (state.connecting) {
       playBtn.innerHTML = '<span class="spinner" aria-hidden="true"></span>';
@@ -540,6 +552,7 @@
     }
     write(KEYS.fav, JSON.stringify(Array.from(state.favorites)));
     renderFavToggle();
+    renderPlayerFav();
     if (state.view === 'list') {
       if (state.favoritesOnly) renderGrid();
       else updateCardStates();
@@ -1254,6 +1267,7 @@
 
   heroPlay.addEventListener('click', togglePlayback);
   playBtn.addEventListener('click', togglePlayback);
+  playerFav.addEventListener('click', () => toggleFav(state.currentId));
   prevBtn.addEventListener('click', () => step(-1));
   nextBtn.addEventListener('click', () => step(1));
 
